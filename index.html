@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111827"><meta name="description" content="Controle de abastecimentos e consumo dos seus veículos.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>FuelTrack</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#inicio"><span class="brand-mark">F</span><span>Fuel<span class="brand-light">Track</span></span></a>
+      <nav class="nav" aria-label="Navegação principal">
+        <button class="nav-item active" data-view="inicio"><span>▦</span> Visão geral</button>
+        <button class="nav-item" data-view="veiculos"><span>▣</span> Minha garagem</button>
+        <button class="nav-item" data-view="abastecimentos"><span>◉</span> Abastecimentos</button>
+        <button class="nav-item" data-view="estatisticas"><span>⌁</span> Estatísticas</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="local-status"><i></i><span>Dados salvos neste dispositivo</span></div><button class="nav-item" data-view="configuracoes"><span>⚙</span> Configurações</button></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow" id="eyebrow">SEU RESUMO</div><h1 id="page-title">Visão geral</h1></div><button class="primary" id="quick-add">＋ Novo abastecimento</button><button class="mobile-menu" id="mobile-menu" aria-label="Abrir menu">☰</button></header>
+      <section id="view-root" class="view-root" aria-live="polite"></section>
+      <footer>FuelTrack <span>•</span> Seus dados ficam no seu dispositivo.</footer>
+    </main>
+  </div>
+  <dialog id="modal" class="modal"><form id="modal-form" method="dialog"><div class="modal-head"><div><div class="eyebrow" id="modal-eyebrow">NOVO REGISTRO</div><h2 id="modal-title">Adicionar</h2></div><button type="button" class="icon-button" id="close-modal" aria-label="Fechar">✕</button></div><div id="modal-body"></div><div class="modal-actions"><button type="button" class="secondary" id="cancel-modal">Cancelar</button><button type="submit" class="primary" id="save-modal">Salvar</button></div></form></dialog>
+  <input type="file" id="import-file" accept="application/json,.json" hidden>
+  <script src="app.js"></script>
+</body></html>
